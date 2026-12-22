@@ -68,6 +68,7 @@ header{
   height: 3px;
   background: white;
   margin: 5px;
+  border-radius: 10px;
 }
 
   /* Hero */
@@ -395,8 +396,6 @@ footer{
 
 /* hamburger navbar */
 
-
-
 @media (max-width: 768px) {
   .hamburger {
     display: block;
@@ -408,7 +407,7 @@ footer{
     position: absolute;
     top: 65px;
     right: 0;
-    background: #222;
+    background:rgba(0, 0, 0, 0.625);
     width: 200px;
     padding: 20px;
   }
@@ -465,19 +464,7 @@ footer{
 ========================= */
 @media (max-width: 768px) {
 
-    .navbar {
-        flex-direction: column;
-        height: auto;
-        padding: 15px 5%;
-        gap: 15px;
-    }
-
-    .nav-links {
-        gap: 18px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
+ 
     .hero {
         flex-direction: column-reverse;
         text-align: center;
@@ -563,15 +550,6 @@ footer{
    Small Mobile (480px and below)
 ========================= */
 @media (max-width: 480px) {
-
-    .navbar {
-        padding: 12px;
-    }
-
-    .nav-links {
-        gap: 12px;
-        font-size: 14px;
-    }
 
     .hero {
         padding: 40px 20px;
