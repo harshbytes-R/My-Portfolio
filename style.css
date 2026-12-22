@@ -17,6 +17,7 @@ body{
     color: white;
     
 }
+/* Navbar  */
 
 header{
     position: sticky;
@@ -57,7 +58,17 @@ header{
     color: rgba(255, 255, 255, 0.655);
 }
 
-
+.hamburger{
+    display: none;
+    cursor: pointer;
+}
+.hamburger span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  background: white;
+  margin: 5px;
+}
 
   /* Hero */
 
@@ -168,6 +179,10 @@ a{
 .about p span{
     font-size: 22px;
    
+}
+
+.ab-email:hover{
+  color: rgba(255, 255, 255, 0.54);
 }
 .resume-btn a{
     font-size: 20px;
@@ -375,6 +390,33 @@ footer{
 
 
 
+
+
+
+/* hamburger navbar */
+
+
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 65px;
+    right: 0;
+    background: #222;
+    width: 200px;
+    padding: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}
 
 /* Media query */
 

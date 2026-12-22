@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
 
     <meta property="og:url" content="https://my-portfolio-harshbytes.vercel.app/">
-<link rel="canonical" href="https://my-portfolio-harshbytes.vercel.app/">
-<meta name="theme-color" content="#000000">
-    
+    <link rel="canonical" href="https://my-portfolio-harshbytes.vercel.app/">
+    <meta name="theme-color" content="#000000">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
         content="Harsh Maurya is a Frontend Web Developer skilled in HTML, CSS, Git, and responsive web design. Explore my projects and portfolio.">
@@ -62,6 +62,13 @@
                 <li><a href="#contact">Contact</a></li>
 
             </ul>
+
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
         </nav>
     </header>
 
@@ -101,11 +108,12 @@
         <section class="about" id="about">
             <h2>About Me</h2>
 
-            <p>I am Harsh Maurya, a Developer passionate about creating responsive and user-friendly websites using HTML
-                and CSS. I enjoy building modern web interfaces and continuously improving my web development skills
+            <p>I am Harsh Maurya, a Developer passionate about creating responsive and user-friendly websites.
+                I enjoy building modern web interfaces and continuously improving my web development skills
                 through practical projects</p>
 
-            <p><span>Email: harshmaurya9891@gmail.com</span></p>
+            <p><span>Email: <a class="ab-email" href="mailto:harshmaurya9891@gmail.com">harshmaurya9891@gmail.com</a>
+                </span></p>
 
             <div class="resume-btn">
                 <a href="IMAGE/Resume Harsh Maurya.pdf">Resume</a>
@@ -136,6 +144,11 @@
                     <span>Git</span>
                 </div>
 
+                <div class="card-4 card">
+                    <i class="fa-brands fa-js" style="color: #F7DF1E;"></i>
+                    <span>JS</span>
+                </div>
+
             </div>
 
         </section>
@@ -164,17 +177,18 @@
                         Delhi</p>
 
                     <p><i class="fa-solid fa-phone"></i>
-                        7827004744</p>
+                        <a href="tel:+917827004744">7827004744</a>
+                    </p>
 
                     <p class="Email"><i class="fa-regular fa-envelope"></i>
-                        harshmaurya9891@gmail.com</p>
+                        <a href="mailto:harshmaurya9891@gmail.com">harshmaurya9891@gmail.com</a>
+                    </p>
 
 
                     <h3>Follow Me</h3>
 
                     <div class="social-link">
-                        <a href="https://www.linkedin.com/in/harsh-maurya-00b9b3247?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-                            target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
                         <a href="https://www.instagram.com/harsh_maurya77?igsh=MTB3amNqdjl6ejBvag==" target="_blank"><i
                                 class="fa-brands fa-instagram"></i></a>
                         <a href="https://github.com/harshbytes-R" target="_blank"><i
@@ -188,8 +202,7 @@
                 <!-- right-side -->
 
                 <div class="contact-form">
-                    <form action="https://formspree.io/f/xbdvepek"
-                         method="POST">
+                    <form action="https://formspree.io/f/xbdvepek" method="POST">
                         <h3>Contact Me</h3>
 
                         <input type="text" name="name" placeholder="Your Name" required>
@@ -232,6 +245,13 @@
             <p>Made With <i class="fa-solid fa-heart"></i> </p>
         </div>
     </footer>
+
+
+
+
+
+
+
 
 </body>
 
